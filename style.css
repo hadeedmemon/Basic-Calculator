@@ -1,0 +1,88 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0; 
+}
+
+/* Calculator Container */
+.calculator-body {
+    background-color: #333;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    width: 350px; 
+    overflow: hidden;
+}
+
+/* Display Screen */
+#display {
+    width: 100%;
+    height: 80px;
+    background-color: #444; 
+    color: white;
+    font-size: 3.5rem;
+    border: none;
+    text-align: right;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 1px; 
+    padding: 1px;
+}
+
+button {
+    height: 70px;
+    background-color: #555;
+    color: white;
+    font-size: 1.5rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    border-radius: 0;
+}
+
+/* Hover Effect */
+button:hover {
+    background-color: #666;
+}
+button:active {
+    background-color: #777;
+    transform: scale(0.99);
+}
+
+
+.btn-operator {
+    background-color: #ff9500; 
+}
+.btn-operator:hover {
+    background-color: #ffa52f;
+}
+
+/* Equal button */
+.btn-equal {
+    background-color: #4CAF50; 
+        grid-column: span 1; 
+}
+.btn-equal:hover {
+    background-color: #60B863;
+}
+
+
+.btn-clear, .btn-delete {
+    background-color: #d3d3d3; 
+    color: #333;
+}
+.btn-clear:hover, .btn-delete:hover {
+    background-color: #e0e0e0;
+}
+
