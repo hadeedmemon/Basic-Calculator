@@ -37,6 +37,9 @@ function calculate() {
         
 
         display.value = result;
+    } catch (error) {
+        display.value = 'Error';
+    }
         
    
 }

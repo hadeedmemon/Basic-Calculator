@@ -51,7 +51,6 @@ button {
     border-radius: 0;
 }
 
-/* Hover Effect */
 button:hover {
     background-color: #666;
 }
@@ -68,7 +67,6 @@ button:active {
     background-color: #ffa52f;
 }
 
-/* Equal button */
 .btn-equal {
     background-color: #4CAF50; 
         grid-column: span 1; 
